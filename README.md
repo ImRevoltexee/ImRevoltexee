@@ -14,7 +14,7 @@ Backend, bots and tooling. Python · TypeScript · PHP.
 
 ## Selected work
 
-<sub>ordered by stars, refreshed automatically — last build 2026-11-28 11:09 UTC</sub>
+<sub>ordered by stars, refreshed automatically — last build 2026-11-29 11:15 UTC</sub>
 
 <table>
 <tr>
