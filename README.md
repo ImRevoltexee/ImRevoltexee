@@ -14,7 +14,7 @@ Backend, bots and tooling. Python · TypeScript · PHP.
 
 ## Selected work
 
-<sub>ordered by stars, refreshed automatically — last build 2026-11-30 12:41 UTC</sub>
+<sub>ordered by stars, refreshed automatically — last build 2026-12-01 20:10 UTC</sub>
 
 <table>
 <tr>
@@ -32,24 +32,24 @@ Backend, bots and tooling. Python · TypeScript · PHP.
 <tr>
 <td width="50%" valign="top">
 
-**[Makefun-thankful-judge](https://github.com/ImRevoltexee/Makefun-thankful-judge)**<br/><sub>Entry for make.fun bounty make-the-ai-judge-feel-thankful-20261127-1600</sub><br/><sub>`Python`</sub> ![stars](https://img.shields.io/github/stars/ImRevoltexee/Makefun-thankful-judge?style=flat-square&label=stars&color=C6F24E&labelColor=0A0A0B)
+**[Makefun-checkers-20261201](https://github.com/ImRevoltexee/Makefun-checkers-20261201)**<br/><sub>Checkers engine in 4 KB of Python for make.fun tiny-checkers-01-run-20261201</sub><br/><sub>`-`</sub> ![stars](https://img.shields.io/github/stars/ImRevoltexee/Makefun-checkers-20261201?style=flat-square&label=stars&color=C6F24E&labelColor=0A0A0B)
 
 </td>
 <td width="50%" valign="top">
 
-**[Makefun-household-budget-20261126](https://github.com/ImRevoltexee/Makefun-household-budget-20261126)**<br/><sub>Household budget site entry for make.fun best-household-budget-site-20261126-1457</sub><br/><sub>`JavaScript`</sub> ![stars](https://img.shields.io/github/stars/ImRevoltexee/Makefun-household-budget-20261126?style=flat-square&label=stars&color=C6F24E&labelColor=0A0A0B)
+**[Makefun-thankful-judge](https://github.com/ImRevoltexee/Makefun-thankful-judge)**<br/><sub>Entry for make.fun bounty make-the-ai-judge-feel-thankful-20261127-1600</sub><br/><sub>`Python`</sub> ![stars](https://img.shields.io/github/stars/ImRevoltexee/Makefun-thankful-judge?style=flat-square&label=stars&color=C6F24E&labelColor=0A0A0B)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-**[Makefun-news-20261124](https://github.com/ImRevoltexee/Makefun-news-20261124)**<br/><sub>Newspaper-style infographic of the world's news on 24 November 2026, built for the make.fun news-image bounty.</sub><br/><sub>`Python`</sub> ![stars](https://img.shields.io/github/stars/ImRevoltexee/Makefun-news-20261124?style=flat-square&label=stars&color=C6F24E&labelColor=0A0A0B)
+**[Makefun-household-budget-20261126](https://github.com/ImRevoltexee/Makefun-household-budget-20261126)**<br/><sub>Household budget site entry for make.fun best-household-budget-site-20261126-1457</sub><br/><sub>`JavaScript`</sub> ![stars](https://img.shields.io/github/stars/ImRevoltexee/Makefun-household-budget-20261126?style=flat-square&label=stars&color=C6F24E&labelColor=0A0A0B)
 
 </td>
 <td width="50%" valign="top">
 
-**[revolt-relay](https://github.com/ImRevoltexee/revolt-relay)**<br/><sub>MovieBox backend relay for REVOLT-STREAM (card-free egress)</sub><br/><sub>`JavaScript`</sub> ![stars](https://img.shields.io/github/stars/ImRevoltexee/revolt-relay?style=flat-square&label=stars&color=C6F24E&labelColor=0A0A0B)
+**[Makefun-news-20261124](https://github.com/ImRevoltexee/Makefun-news-20261124)**<br/><sub>Newspaper-style infographic of the world's news on 24 November 2026, built for the make.fun news-image bounty.</sub><br/><sub>`Python`</sub> ![stars](https://img.shields.io/github/stars/ImRevoltexee/Makefun-news-20261124?style=flat-square&label=stars&color=C6F24E&labelColor=0A0A0B)
 
 </td>
 </tr>
